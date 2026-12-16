@@ -106,12 +106,36 @@ test("formatPrintableLog wraps records in a printable log", () => {
   assert.ok(log.includes("End of log."));
 });
 
+test("formatPrintableLog wraps multiple record kinds in one printable log", () => {
+  const records = [];
+  addAnimalRecord(records, { id: "A1", name: "Bessie" });
+  addEquipmentRecord(records, { id: "E1", name: "Tractor" });
+  addCropRecord(records, { id: "C1", field: "North Field" });
+  const log = formatPrintableLog(records);
+  assert.ok(log.includes("FARM RECORD LOG"));
+  assert.ok(log.includes("Bessie"));
+  assert.ok(log.includes("Tractor"));
+  assert.ok(log.includes("North Field"));
+  assert.ok(log.includes("End of log."));
+  // Three record lines plus header/footer should appear.
+  const count = (log.match(/^(ANIMAL|EQUIPMENT|CROP)/gm) || []).length;
+  assert.strictEqual(count, 3);
+});
+
 test("validateRecord accepts valid records and rejects invalid ones", () => {
   assert.ok(validateRecord({ kind: "animal", name: "Bessie" }).ok);
   assert.ok(!validateRecord({ kind: "tractor", name: "X" }).ok);
   assert.ok(!validateRecord({}).ok);
   assert.ok(!validateRecord(null).ok);
 });
+
+test("validateRecord returns specific error messages", () => {
+  const result = validateRecord({ kind: "tractor" });
+  assert.ok(!result.ok);
+  assert.ok(Array.isArray(result.errors));
+  assert.ok(result.errors.length > 0);
+});
+
 
 test("add*Record throws when records is not an array", () => {
   assert.throws(() => addAnimalRecord(null, { kind: "animal" }), TypeError);

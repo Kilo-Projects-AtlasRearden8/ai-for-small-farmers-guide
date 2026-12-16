@@ -31,30 +31,45 @@
   from files on your own computer. No account, no subscription, and no
   internet needed once you have downloaded the folder.</p>
 
-  <h3>What is inside</h3>
+  <h3>Step 1: Install Ollama</h3>
+  <p>Ollama is free, open-source software that runs AI models on your own
+  computer.</p>
+  <ol>
+    <li>Go to <a href="https://ollama.com">ollama.com</a> and download Ollama
+    for Windows, Mac, or Linux.</li>
+    <li>Open the installer and follow the prompts.</li>
+    <li>Open a terminal or command prompt and type:</li>
+  </ol>
+  <pre>ollama --version</pre>
+  <p>You should see a version number. If you see "command not found," restart
+  your computer and try again.</p>
+
+  <h3>Step 2: Download and run an AI model</h3>
+  <p>The model is the "brain." We recommend starting with <code>llama3.2</code>
+  (about 2 gigabytes, runs well on ordinary computers).</p>
+  <pre>ollama run llama3.2</pre>
+  <p>The first time, Ollama downloads the model. After that it stays on your
+  computer and works with no internet. Type a quick test:</p>
+  <pre>Say hello like a friendly neighbor.</pre>
+  <p>Type <code>/bye</code> to exit.</p>
+
+  <h3>Step 3: Keep records, write emails, read regulations</h3>
   <ul>
-    <li><strong>Getting started</strong> — installing and running local AI
-    (Ollama) on your own computer.</li>
-    <li><strong>Keeping farm records</strong> — animal, equipment, and crop
-    records with printable log sheets.</li>
-    <li><strong>Supplier emails and regulations</strong> — draft emails and
-    read government rules in plain English.</li>
+    <li><a href="records.html">View and print the animal, equipment, and crop
+    log sheets.</a></li>
+    <li><a href="emails.html">View supplier email templates and
+    regulation-reading prompts.</a></li>
   </ul>
-
-  <h3>Try the printable log sheets</h3>
-  <p><a href="records.html">View and print the animal, equipment, and crop
-  log sheets.</a></p>
-
-  <h3>Try the email and regulation helpers</h3>
-  <p><a href="emails.html">View email templates and regulation-reading
-  prompts.</a></p>
 
   <h3>Read the full Markdown guide</h3>
   <p>Open these files in any text editor:</p>
   <ul>
-    <li><a href="../docs/getting-started.md">docs/getting-started.md</a></li>
-    <li><a href="../docs/keeping-farm-records.md">docs/keeping-farm-records.md</a></li>
-    <li><a href="../docs/drafting-emails-and-reading-regulations.md">docs/drafting-emails-and-reading-regulations.md</a></li>
+    <li><a href="../docs/getting-started.md">docs/getting-started.md</a> —
+    installing and running local AI</li>
+    <li><a href="../docs/keeping-farm-records.md">docs/keeping-farm-records.md</a>
+    — animal, equipment, and crop records</li>
+    <li><a href="../docs/drafting-emails-and-reading-regulations.md">docs/drafting-emails-and-reading-regulations.md</a>
+    — supplier emails and regulations</li>
   </ul>
 
   <h3>Run the automated tests</h3>

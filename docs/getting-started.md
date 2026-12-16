@@ -179,6 +179,43 @@ Or open the static HTML version of this entire manual in your browser:
 
 - site/index.html
 
+## Quick-reference prompt card
+
+Copy and paste these into Ollama (`ollama run llama3.2`), then fill in your own
+details. All of them work offline on your own computer.
+
+**Check that Ollama is ready:**
+```
+ollama --version
+```
+
+**Download and run a model:**
+```
+ollama run llama3.2
+```
+
+**Say hello to the AI (a good first test):**
+```
+Say hello like a friendly neighbor.
+```
+
+**Exit Ollama when you are done:**
+```
+/bye
+```
+
+## Plain-English glossary
+
+- **Local AI:** AI that runs on your own computer instead of a company's server.
+  Nothing you type leaves your machine.
+- **Model:** The file (the "brain") that Ollama downloads and runs, such as
+  `llama3.2` or `phi3.5`.
+- **Prompt:** The question or instruction you type into the AI.
+- **Ollama:** Free, open-source software that downloads and runs local AI
+  models.
+- **Terminal / command prompt:** The text window where you type commands such
+  as `ollama run llama3.2`.
+
 ## Credit
 
 Published by Asdale Dynamics, LLC. Copyright (c) 2026 Asdale Dynamics, LLC.

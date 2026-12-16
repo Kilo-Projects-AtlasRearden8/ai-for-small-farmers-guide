@@ -224,6 +224,63 @@ The static HTML site includes the same content in your browser:
 
 - site/index.html
 
+## Quick-reference prompt card
+
+Copy and paste these into Ollama (`ollama run llama3.2`), then fill in your own
+details. All of them work offline on your own computer.
+
+**Animal record:**
+```
+Turn these barn notes into a clean animal health record using this format:
+
+Animal: <name>
+Breed: <breed>
+Date of birth: <date>
+Last bred: <date>
+Last vaccinated: <date>
+Next vaccination due: <date>
+Notes: <notes>
+
+Here are my notes: <paste your scribbled notes here>
+```
+
+**Equipment record:**
+```
+Turn these notes into a clean equipment maintenance record using this format:
+
+Equipment: <name>
+Type: <type>
+Identification number: <id>
+Last service: <date>
+Next service due: <date>
+Notes: <notes>
+
+Here are my notes: <paste your notes here>
+```
+
+**Crop record:**
+```
+Turn these notes into a clean crop record using this format:
+
+Field: <field name>
+Crop: <crop and variety>
+Date planted: <date>
+Expected harvest: <date>
+Notes: <notes>
+
+Here are my notes: <paste your notes here>
+```
+
+## Plain-English glossary
+
+- **Breed:** The kind of animal, such as Jersey, Holstein, or Angus.
+- **Vaccination:** A shot that protects an animal from a specific disease.
+- **Field:** A named area of land where you grow crops, such as "North Field."
+- **Variety:** The specific type of a crop, such as "sweet corn" or "Yukon Gold
+  potatoes."
+- **Record:** A written entry that captures what happened, when, and with which
+  animal, piece of equipment, or field.
+
 ## Credit
 
 Published by Asdale Dynamics, LLC. Copyright (c) 2026 Asdale Dynamics, LLC.

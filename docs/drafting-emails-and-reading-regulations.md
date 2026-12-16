@@ -177,6 +177,52 @@ easy to print page by page:
 
 - site/index.html
 
+## Quick-reference prompt card
+
+Copy and paste these into Ollama (`ollama run llama3.2`), then fill in your own
+details. All of them work offline on your own computer.
+
+**Supplier email:**
+```
+Write a short, polite email from a small farmer to a supplier. Use plain
+English. Include:
+
+- My name: <your name>
+- My farm: <farm name>
+- What I want to order or ask about: <item or question>
+- Quantity or size: <quantity>
+- When I need it: <date>
+- How I will pay or pick it up: <payment or pickup>
+- My phone number: <phone>
+- My email: <email>
+
+Keep it under 150 words and end with a simple thank-you.
+```
+
+**Read a regulation:**
+```
+Summarize this regulation in plain English for a small farmer. Explain:
+1. Who this rule applies to
+2. What the farmer must do
+3. Important dates or deadlines
+4. Penalties, if any, written plainly
+
+Paste the regulation text below:
+<paste regulation text here>
+```
+
+## Plain-English glossary
+
+- **Regulation:** A rule written by a government agency that tells you what you
+  must or must not do.
+- **Extension office:** Your local county office that helps farmers with
+  questions about crops, animals, and regulations. Often free to call or visit.
+- **Health certificate:** A paper signed by a veterinarian stating an animal is
+  healthy enough to move or sell.
+- **Supplier:** A business you buy feed, seed, equipment, or other farm
+  supplies from.
+- **Penalty:** A fine or other consequence for breaking a rule.
+
 ## Credit
 
 Published by Asdale Dynamics, LLC. Copyright (c) 2026 Asdale Dynamics, LLC.
