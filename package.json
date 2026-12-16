@@ -1,0 +1,10 @@
+{
+  "name": "ai-for-small-farmers-guide",
+  "version": "1.0.0",
+  "description": "Beginner manual and static site for small farmers using local AI to keep animal, equipment, and crop records, draft supplier emails, and read regulations. Published by Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "author": "Asdale Dynamics, LLC",
+  "scripts": {
+    "test": "node --test"
+  }
+}

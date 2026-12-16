@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Records &amp; Logs — AI for Small Farmers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Records &amp; Printable Logs</h1>
+  <p>Animal, equipment, and crop records you can print and use on the farm.</p>
+  <p><strong>Published by Asdale Dynamics, LLC.</strong></p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="records.html">Records &amp; Logs</a>
+  <a href="emails.html">Emails &amp; Regulations</a>
+  <a href="../docs/keeping-farm-records.md">Full record-keeping guide (Markdown)</a>
+</nav>
+
+<main>
+  <h2>Printable log sheets</h2>
+  <p>Print these pages, staple them to a clipboard, and keep one in the barn,
+  one in the machine shed, and one by the kitchen table. Fill them out by hand
+  during the day, then copy them into your computer once a week using the AI
+  prompts in the full guide.</p>
+
+  <section>
+    <h3>Animal health log</h3>
+    <pre id="animal-log"></pre>
+  </section>
+
+  <section>
+    <h3>Equipment maintenance log</h3>
+    <pre id="equipment-log"></pre>
+  </section>
+
+  <section>
+    <h3>Crop planting log</h3>
+    <pre id="crop-log"></pre>
+  </section>
+
+  <p><a href="index.html">Back to home</a> ·
+  <a href="../docs/keeping-farm-records.md">Read the full chapter</a></p>
+</main>
+
+<footer>
+  <p>&copy; 2026 Asdale Dynamics, LLC.</p>
+</footer>
+
+<script>
+document.getElementById('animal-log').textContent = [
+  '============================================================',
+  'ANIMAL HEALTH LOG',
+  'Farm: ________________________  Month: ____________  Year: ____',
+  '',
+  'Date | Animal ID | Name | Observation | Action taken | Follow-up',
+  '-----|-------------|------|-------------|--------------|---------',
+  '     |             |      |             |              |         ',
+  '     |             |      |             |              |         ',
+  '     |             |      |             |              |         ',
+  '     |             |      |             |              |         ',
+  '     |             |      |             |              |         ',
+  '',
+  'Vaccinations this month:',
+  '______________________________________________________________',
+  '______________________________________________________________',
+  '',
+  'Breeding / due dates:',
+  '______________________________________________________________',
+  '______________________________________________________________',
+  '============================================================'
+].join('\n');
+
+document.getElementById('equipment-log').textContent = [
+  '============================================================',
+  'EQUIPMENT MAINTENANCE LOG',
+  'Month: ________________________  Year: ____',
+  '',
+  'Equipment | Last service | Next service due | Oil/filter | Notes',
+  '----------|--------------|------------------|------------|------',
+  '          |              |                  |            |     ',
+  '          |              |                  |            |     ',
+  '          |              |                  |            |     ',
+  '          |              |                  |            |     ',
+  '',
+  'Repairs needed:',
+  '______________________________________________________________',
+  '______________________________________________________________',
+  '============================================================'
+].join('\n');
+
+document.getElementById('crop-log').textContent = [
+  '============================================================',
+  'CROP PLANTING LOG',
+  'Year: ____',
+  '',
+  'Field | Crop and variety | Date planted | Expected harvest | Notes',
+  '------|------------------|--------------|------------------|------',
+  '      |                  |              |                  |     ',
+  '      |                  |              |                  |     ',
+  '      |                  |              |                  |     ',
+  '',
+  'Soil amendments / fertilizer used:',
+  '______________________________________________________________',
+  '______________________________________________________________',
+  '============================================================'
+].join('\n');
+</script>
+
+</body>
+</html>
